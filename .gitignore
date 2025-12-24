@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Node
+node_modules/
+Addition-Learning-App/frontend/node_modules/
+
+# Django
+db.sqlite3
+
+# Next.js build output
+.next/
+Addition-Learning-App/frontend/.next/
+
